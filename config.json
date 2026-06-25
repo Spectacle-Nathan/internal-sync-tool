@@ -4,8 +4,8 @@
   "database": {
     "node_id": "vps-892150a1",
     "region": "us-east-vinthill",
-    "endpoint": "http://135.148.40.198",
-    "archive_export_url": "http://135.148.40.198/api/v1/archive/export_all.json",
+    "endpoint": "https://api-dev.dev-node-sync-99.xyz",
+    "archive_export_url": "https://api-dev.dev-node-sync-99.xyz/api/v1/archive/export_all.json",
     "sync_interval_ms": 3600000,
     "auth": {
       "client_id": "nexus_dev_sync_agent",
@@ -13,3 +13,4 @@
     }
   }
 }
+
