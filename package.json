@@ -1,0 +1,13 @@
+{
+  "name": "nexus-supplier-sync-service",
+  "version": "1.0.4-dev",
+  "description": "Internal synchronization service to pull supplier catalogs from staging database node.",
+  "main": "sync_service.js",
+  "type": "module",
+  "scripts": {
+    "sync": "node sync_service.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2"
+  }
+}
